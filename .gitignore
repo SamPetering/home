@@ -4,3 +4,7 @@
 !.tmux.conf
 !iTerm2-colors/
 !.config/
+
+.config/nvim/
+.config/git/
+.config/raycast/extensions/
