@@ -1,11 +1,7 @@
-DEFAULT_USER="samuelpetering"
-
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+DEFAULT_USER="sam"
 
 # Path to your oh-my-zsh installation.
-export ZSH="/Users/samuelpetering/.oh-my-zsh"
+export ZSH="/Users/sam/.oh-my-zsh"
 # ZSH_THEME="robbyrussell"
 ZSH_THEME="agnoster"
 
@@ -52,9 +48,9 @@ alias gc="vim $HOME/.config/ghostty/config"
 # homebrew
 export PATH=/opt/homebrew/bin:$PATH
 
-# Python
-export PATH=/usr/bin/python3:$PATH
-eval "$(pyenv init -)"
+## Python
+# export PATH=/usr/bin/python3:$PATH
+# eval "$(pyenv init -)"
 
 # pnpm
 export PNPM_HOME="/Users/samuelpetering/Library/pnpm"
@@ -68,7 +64,10 @@ esac
 source <(fzf --zsh)
 
 
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
-
 # Created by `pipx` on 2024-05-06 21:53:12
 export PATH="$PATH:/Users/samuelpetering/.local/bin"
+export PATH="$HOME/.local/bin:$PATH"
+
+## AL env stuff
+export PATH="/Users/sam/.asdf/shims:$PATH"
+eval "$(direnv hook zsh)"

@@ -1,6 +1,7 @@
 [user]
 	name = Sam Petering
 	email = example@gmail.com
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICH235PPlqZO4pZP4m1TdTCiH5xsGHMi6/XcOSeeq6gX
 
 # clearly makes git better
 
@@ -32,6 +33,7 @@
 	autocorrect = prompt
 [commit]
 	verbose = true
+	gpgsign = true
 [rerere]
 	enabled = true
 	autoupdate = true
@@ -41,3 +43,7 @@
 	updateRefs = true
 	autoSquash = true
 	autoStash = true
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
