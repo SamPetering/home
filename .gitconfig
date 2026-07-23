@@ -47,3 +47,5 @@
 	format = ssh
 [gpg "ssh"]
 	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+[url "git@github.com:angellist/"]
+	insteadOf = https://github.com/angellist/

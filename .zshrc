@@ -71,3 +71,7 @@ export PATH="$HOME/.local/bin:$PATH"
 ## AL env stuff
 export PATH="/Users/sam/.asdf/shims:$PATH"
 eval "$(direnv hook zsh)"
+export GOPRIVATE=github.com/angellist/*
+export GOBIN=$HOME/bin
+export PATH=$(go env GOBIN):$PATH
+source <(al completion zsh)
